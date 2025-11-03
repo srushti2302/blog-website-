@@ -1,0 +1,58 @@
+.post {
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  margin-left: 100px;
+
+}
+
+.postImg {
+  object-fit: cover;
+  height: auto;
+}
+
+.postInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.postCat {
+  font-family: 'Varela Round', Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  color: #be9656;
+  margin-top: 15px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.postTitle {
+  font-family: 'Josefin Sans', Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: 900;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.postDate {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 17px;
+  font-weight: 400;
+  color: #797979;
+  margin-top: -20px;
+}
+
+.postDesc {
+  font-family: 'Varela Round', Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  color: #444444;
+  margin-top: 15px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+}
